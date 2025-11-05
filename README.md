@@ -1,6 +1,4 @@
-# mi-hoja-de-vida
-markdown
-CopiarEditar
+
 # Mi hoja de vida
 Sebastián Rojas Herrera
 sebastian.rojas-h@uniminuto.edu.co
